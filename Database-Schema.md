@@ -1,1 +1,1 @@
-![](https://github.com/FremaAwuku/Zodi-App/blob/master/db_schema.png.png)
+![](https://github.com/FremaAwuku/Zodi-App/blob/master/db_schema.png)
