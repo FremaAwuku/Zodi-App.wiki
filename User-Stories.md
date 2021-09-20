@@ -68,12 +68,6 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 
 
-
-
-
-
-
-
 ***Logout Functionality Complete***
 **User Story**
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
@@ -82,7 +76,6 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] When clicking this button/link the session ends and the user is logged out. 
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in 
 - [ ] The logged out user can log in with a separate account without issue. 
-
 
 
 ***Demo Login Functionality Complete***
@@ -101,3 +94,23 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
+
+***Mobile Responsiveness***
+**User Story**
+As a User, I would like to comfortably use the application with appropriate styling and responsiveness on my phone without hiccups or css bugs. 
+- [ ] Media Queries and Google Dev tools to cycle through different looks.
+
+***Updating Profile Picture***
+**User Story**
+As a User I would like to click on a circular placeholder photo icon to change my profile picture so I know that is where and how I can change my profile image. 
+**Acceptance Criteria**
+- [ ] Upon sign of new account an "profile anon" icon to indicate the ability to change that photo 
+- [ ] Photo will be circular in convention and clicking on that circle will open up an AWS file upload. 
+
+***Updating Profile Picture***
+**User Story**
+As a User I would like to click on a circular placeholder photo icon to change my profile picture so I know that is where and how I can change my profile image. 
+**Acceptance Criteria**
+- [ ] Upon sign of new account an "profile anon" icon to indicate the ability to change that photo 
+- [ ] Photo will be circular in convention and clicking on that circle will open up an AWS file upload. 
+
