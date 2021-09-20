@@ -3,12 +3,12 @@
 ## 1. Accounts
 - Users can sign up, log in and out of the website. 
 - Users can use a demo login to explore all features on the website.
-- Users can update Sun signs and Moon signs to their profiles 
+- Users can update Sun signs to their profiles 
 - Users can update their profile photos
 
 
 ## 2. List of Signs
-- User can calculate sun/moon signs and keep those calculations on a list to refer back to later
+- User can calculate sun signs and keep those calculations on a list to refer back to later
 - User can add existing users or themselves to a list of charts 
 - User can input calculate sun and moon sign and compatibility and have information added to a list
 - User can edit/add other users to their list and 
