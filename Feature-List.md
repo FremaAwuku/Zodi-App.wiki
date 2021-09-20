@@ -20,9 +20,9 @@
 - User can edit 
 - User can delete signs on their list 
 
-## 5. Friends 
-- User can add friends 
--Users can Delete friends 
+## 5. Friends / Friends Request
+- User can add friends when approved by other friend
+-Users can Delete friends and have it appear on both friends lists
 
 
 ## 6. User Horoscopes
