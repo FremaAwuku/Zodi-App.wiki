@@ -138,6 +138,12 @@ As a User I would to send friend requests as well as receive pending request to 
 
 
 
+***Daily Horoscope***
+**User Story**
+As a User I would get a daily horoscope that pertains to my sun sign. 
+**Acceptance Criteria**
+- [ ] upon logging in I would have access to my horoscope on my user profile. 
+- [ ] within the area presenting the horoscope with contain a button that redirects you to the horoscope feed to make a post with daily horoscope
 
 
 
