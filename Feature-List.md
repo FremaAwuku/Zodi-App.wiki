@@ -7,15 +7,6 @@
 - Users can update their profile photos
 
 
-## 2. Sun and Moon Sign
- 
-
-
-## 3. Compatibility 
-- User can calculate  compatibility with another sign 
-- User can choose from their list to calculate compatibility
-
-
 ## 4. List of Signs
 - User can calculate sun/moon signs and keep those calculations on a list to refer back to later
 - User can add existing users or themselves to a list of charts 
@@ -25,12 +16,13 @@
 
 ## 5. Friends / Friends Request
 - User can add friends when approved by other friend
+- Users have a list of pending friend requests
 -Users can Delete friends and have it appear on both friends lists
-
+ 
+----------BONUS-----------BONUS----------BONUS-----------BONUS----------BONUS-----------BONUS
 
 ## 6. User Horoscopes
-- User can Get Daily Horoscopes on Their Profiles
-
+- User can Get Daily Horoscopes on Their Profiles from a 3rd party API
 
 ## 7. Horoscope Feed 
 - Users can Read Horoscope Feed 
