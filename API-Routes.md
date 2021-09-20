@@ -18,28 +18,25 @@
 - PUT api/users/:userId/zodiac_list/
 - DELETE api/users/:userId/zodiac_list/
 
-##friends list 
+## Friends List 
 - GET api/users/:userId/friends_list/
 - POST api/users/:userId/friends_list/
 - DELETE api/users/:userId/friends_list/
 
 
-## posts
-- GET /posts/
-- GET /posts/:postID
-- POST /posts/new
-- PUT /posts/:postID
-- DELETE /posts/:postID
-- GET /posts/:postID/likes
-- POST /posts/:postID/likes
-- DELETE /posts/:postID/likes
+## Horoscope Feed
+- GET api/posts/
+- GET api/posts/:postID
+- POST api/posts/new
+- PUT api/posts/:postID
+- DELETE api/posts/:postID
 
 
 ## comments
-- GET /comments/
-- POST /comments/
-- PUT /comments/:commentID
-- DELETE /comments/:commentID
+- GET api/posts/:postID/comments/
+- POST api/posts/:postID/comments/
+- PUT api/posts/:postID/comments/:commentID
+- DELETE api/posts/:postID/comments/:commentID
 
 
 
