@@ -5,7 +5,6 @@
 - GET api/users/:userID
 - POST api/users/:userID
 - PUT api/users/:userId/sun
-- PUT api/users/:userId/moon
 - PUT api/users/:userId/picture
 - GET api/users/signup
 - POST api/users/signup
@@ -17,6 +16,7 @@
 - POST api/users/:userId/zodiac_list/
 - PUT api/users/:userId/zodiac_list/
 - DELETE api/users/:userId/zodiac_list/
+- POST api/users/:userId/zodiac_list/compatibility 
 
 ## Friends List 
 - GET api/users/:userId/friends_list/
