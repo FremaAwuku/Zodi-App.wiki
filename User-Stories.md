@@ -147,3 +147,19 @@ As a User I would get a daily horoscope that pertains to my sun sign.
 
 
 
+***Horoscope Feed***
+**User Story**
+As a User I can post , edit, and delete my posts on the horoscope feed.
+**Acceptance Criteria**
+- [ ] with an existing daily horoscope i can add additional content to my horoscope and post it to the feed 
+- [ ] i have the ability to edit my specific post content on the feed.
+- [ ] i have the ability to delete my horoscope post from the horoscope feed
+
+
+
+***Daily Tarot BONUS***
+**User Story**
+As a User I would get a daily tarot card with a small des. 
+**Acceptance Criteria**
+- [ ] upon logging in I would have access to my horoscope on my user profile. 
+- [ ] within the area presenting the horoscope with contain a button that redirects you to the horoscope feed to make a post with daily horoscope
