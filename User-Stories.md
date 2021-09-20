@@ -107,10 +107,10 @@ As a User I would like to click on a circular placeholder photo icon to change m
 - [ ] Upon sign of new account an "profile anon" icon to indicate the ability to change that photo 
 - [ ] Photo will be circular in convention and clicking on that circle will open up an AWS file upload. 
 
-***Updating Profile Picture***
+***Updating Sun Sign***
 **User Story**
-As a User I would like to click on a circular placeholder photo icon to change my profile picture so I know that is where and how I can change my profile image. 
+As a User I would like to update my user profile to Sun sign,
 **Acceptance Criteria**
 - [ ] Upon sign of new account an "profile anon" icon to indicate the ability to change that photo 
 - [ ] Photo will be circular in convention and clicking on that circle will open up an AWS file upload. 
-
+- [ ] 
