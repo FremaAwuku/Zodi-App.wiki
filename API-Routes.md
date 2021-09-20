@@ -18,6 +18,11 @@
 - DELETE api/users/:userId/zodiac_list/
 - POST api/users/:userId/zodiac_list/compatibility 
 
+## Friends Request
+- GET api/users/:userId/friend_request
+- POST api/users/:userId/friend_request
+- DELETE api/users/:userId/friend_request
+
 ## Friends List 
 - GET api/users/:userId/friends_list/
 - POST api/users/:userId/friends_list/
