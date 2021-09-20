@@ -111,6 +111,33 @@ As a User I would like to click on a circular placeholder photo icon to change m
 **User Story**
 As a User I would like to update my user profile to Sun sign,
 **Acceptance Criteria**
-- [ ] Upon sign of new account an "profile anon" icon to indicate the ability to change that photo 
-- [ ] Photo will be circular in convention and clicking on that circle will open up an AWS file upload. 
-- [ ] 
+- [ ] Upon sign of new account an user will have the option to calculate their signs and apply it their accounts.  
+- [ ] If I needed to I can recalculate my sun sign and have that new sign applied to my profile 
+
+***User's List of Signs***
+**User Story**
+As a User I would like to add to, update, and delete rows in my list of signs. I should be able to access all my existing friends as options on a drop down/Search options on my chart. If I add a second user, I should be able to add calculate the compatibility between that user and myself(or another user).
+**Acceptance Criteria**
+- [ ] I navigate to a page of my current saved signs 
+- [ ] i have the option to add a row to my table of signs
+- [ ] i have the option to add a name, calculate a sun sign and , save that calculation as a row in my chart 
+- [ ] I have the ability to use my existing friend or myself as inputs in my chart to be saved as a row 
+- [ ] I have the ability to add a second user to the list row to calculate a compatibility rating 
+- [ ] I have the option to read more about that specific compatibility with a short modal pop out with text about that specific pairing 
+- [ ] i can delete the secondary user from my row and only have a single user and their sun sign information 
+- [ ] i can delete an entire row removing all information 
+
+***Friend Request/Pending Request/Friends List***
+**User Story**
+As a User I would to send friend requests as well as receive pending request to approve or decline so I don't receive any unwanted friends. 
+**Acceptance Criteria**
+- [ ] I have the ability to add prospective friends a friends request
+- [ ] That user would receive that request and choose to accept or decline that request 
+- [ ] If accepted, I will see my pending request disappear on for both users and see my new friend added to my friends list  
+- [ ] If declined, I will see my pending request disappear on for both users
+
+
+
+
+
+
