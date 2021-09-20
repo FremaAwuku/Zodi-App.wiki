@@ -1,1 +1,1 @@
-to be
+![](https://github.com/FremaAwuku/Zodi-App/blob/master/db_schema.png.png)
