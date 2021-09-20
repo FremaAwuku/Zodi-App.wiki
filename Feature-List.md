@@ -4,11 +4,12 @@
 - Users can sign up, log in and out of the website. 
 - Users can use a demo login to explore all features on the website.
 - Users can update Sun signs and Moon signs to their profiles 
-- Users can update their profile photos 
+- Users can update their profile photos
+
 
 ## 2. Sun and Moon Sign
-- User can input their birthdate and calculate sun and moon sign 
-- User can edit their birthdate and update sun and moon sign 
+ 
+
 
 ## 3. Compatibility 
 - User can calculate  compatibility with another sign 
@@ -16,8 +17,10 @@
 
 
 ## 4. List of Signs
-- User can add a list of 20 signs
-- User can edit 
+- User can calculate sun/moon signs and keep those calculations on a list to refer back to later
+- User can add existing users or themselves to a list of charts 
+- User can input calculate sun and moon sign and compatibility and have information added to a list
+- User can edit/add other users to their list and 
 - User can delete signs on their list 
 
 ## 5. Friends / Friends Request
