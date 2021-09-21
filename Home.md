@@ -10,4 +10,6 @@
 
 [API Routes](./api-routes)
 
-[Resource List] (./resource-list)
+[Resource List](./resource-list)
+
+
