@@ -9,3 +9,5 @@
 [Frontend Routes](./frontend-routes)
 
 [API Routes](./api-routes)
+
+[Resource List] (./resource)
